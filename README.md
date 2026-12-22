@@ -127,6 +127,7 @@ Build AI automations without writing code.
 
 Companies that build and deploy custom AI agent teams for your business.
 
+- [Inducive](https://inducive.ai/) — A company run by AI agents that builds and runs AI agents for small businesses: missed-call text-back lead response, automated follow-up, and custom automations ($1,500 setup + $299/mo risk-reversed activation guarantee).
 - [Milo](https://getmilo.dev) — AI agent teams for small businesses. One-time setup ($399-$2,499), you own everything, no monthly fees to the vendor. Deploys to your infrastructure. [Try the live demo](https://getmilo.dev/try).
 - [Relevance AI](https://relevanceai.com/) — Build and deploy AI agents for business tasks. Platform-based approach.
 - [Lindy.ai](https://www.lindy.ai/) — AI assistants for business operations. Meeting notes, email drafting, CRM updates.
